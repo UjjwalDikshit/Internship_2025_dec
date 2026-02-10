@@ -9,10 +9,14 @@ def extract_front_data(front):
 
 import matplotlib.pyplot as plt
 
-def plot_pareto(xs, ys, title):
+
+def plot_pareto(xs, ys, title, filename):
+    plt.figure()
     plt.scatter(xs, ys)
-    plt.xlabel("FLOPs")
-    plt.ylabel("Error")
+    plt.xlabel("Objective 1")
+    plt.ylabel("Objective 2")
     plt.title(title)
     plt.grid(True)
+    plt.savefig(filename)
     plt.show()
+
